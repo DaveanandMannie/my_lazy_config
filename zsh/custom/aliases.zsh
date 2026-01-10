@@ -25,5 +25,8 @@ alias erp-dev-test='cd ~/workspace/pg/erp && source venvs/odoo18/bin/activate &&
 alias erp-portal-server='erp-dev && source venvs/odoo17/bin/activate && cd odoo && python3 odoo-bin -c ../.portalrc --dev all'
 alias portal-dev='cd ~/workspace/pg/portal/'
 
+# [portal]
+alias company-store='cd ~/workspace/pg/company_stores/'
+
 alias lg='lazygit'
 alias ..nvim="../ && nvim"
