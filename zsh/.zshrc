@@ -114,3 +114,4 @@ export PATH="$GOBIN:/usr/local/go/bin:$PATH"
 # node / js / nvm
 export NVM_DIR="$HOME/workspace/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+export PATH="$HOME/.local/bin:$PATH"
