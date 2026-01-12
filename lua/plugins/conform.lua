@@ -12,7 +12,8 @@ return {
 			css = { "biome" },
 			javascript = { "biome" },
 			sql = { "pg_format" },
-      yaml = {"hydra_lsp"}
+      yaml = {"hydra_lsp"},
+        lua = {"stylua"}
 		},
 	},
 	dependencies = {
