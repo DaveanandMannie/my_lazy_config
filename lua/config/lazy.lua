@@ -20,10 +20,10 @@ require("lazy").setup({
     { import = "plugins" },
     { import = "plugins.langs.python" },
     { import = "plugins.langs.go" },
-    {import = "plugins.langs.ruby"},
-    {import = "plugins.langs.biome"},
+    { import = "plugins.langs.ruby" },
+    { import = "plugins.langs.biome" },
     { import = "plugins.langs.xml" },
-        {import ="plugins.langs.lua"},
+    { import = "plugins.langs.lua" },
   },
   defaults = {
     -- By default, only LazyVim plugins will be lazy-loaded. Your custom plugins will load during startup.

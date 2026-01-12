@@ -20,7 +20,7 @@ return {
       "shfmt",
       -- go
       "goimports",
-      "gofumpt"
+      "gofumpt",
     },
   },
 }

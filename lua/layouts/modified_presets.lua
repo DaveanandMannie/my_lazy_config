@@ -27,8 +27,6 @@ local layouts = {
     },
   },
 
-
-
   vs_search = {
     preview = false,
     layout = {

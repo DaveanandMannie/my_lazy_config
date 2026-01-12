@@ -57,11 +57,11 @@ return {
         git_status = { ignored = false },
         grep = { ignored = false, hidden = false, exclude = { "*.po", " *.pot" } },
         todo_comments = { ignored = false, hidden = false },
-        lsp_symbols = {layout = {preset = "lsp_telescope" }},
+        lsp_symbols = { layout = { preset = "lsp_telescope" } },
         files = {
           hidden = true,
           ignored = true,
-          exclude = { "venvs/*", "*.pyc", "*.po" ,"node_modules/*", "bundle/*"},
+          exclude = { "venvs/*", "*.pyc", "*.po", "node_modules/*", "bundle/*" },
           layout = { preset = "file_telescope" },
         },
       },

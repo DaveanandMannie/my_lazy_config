@@ -20,7 +20,7 @@ return {
           init_options = {
             settings = {
               logLevel = "error",
-              configuration = config_path,  -- Use the dynamically set config_path
+              configuration = config_path, -- Use the dynamically set config_path
               configurationPreference = "filesystemFirst",
             },
           },
