@@ -15,7 +15,6 @@ if grep -qEi "(Microsoft|WSL)" /proc/version &> /dev/null; then
 else
   alias wezterm='wezterm'  # Or point to native binary if needed
 fi
-alias docker='sudo docker'
 alias lg='lazygit'
 # [Odoo]
 alias erp-dev='cd ~/workspace/pg/erp/'
