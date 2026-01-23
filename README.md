@@ -1,4 +1,7 @@
-# 💤 LazyVim Config
+## [Gitea](https://gitea.routinedevelopment.ca/DaveanandMannie/lazy_config)
+## [Github mirror](https://github.com/DaveanandMannie/my_lazy_config)
+
+# 💤 LazyVim Config (out of sync)
 
 This is my personal **LazyVim** configuration, designed to run seamlessly on both
 **WSL (Windows)** and **bare-metal Linux** environments. It also integrates
