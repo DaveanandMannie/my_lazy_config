@@ -52,7 +52,7 @@ return {
         explorer = { cycle = false, layout = { preset = "sidebar" } },
         buffers = { layout = { preset = "vs_search" } },
         lines = { main = { current = false }, layout = { preset = "vs_search" } },
-        diagnostics = { layout = { preset = "vs_search" } },
+        diagnostics = { layout = { preset = "vs_search" }, hidden=true },
         diagnostics_buffer = { layout = { preset = "vs_search" } },
         git_status = { ignored = false },
         grep = { ignored = false, hidden = false, exclude = { "*.po", " *.pot" } },
