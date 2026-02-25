@@ -29,3 +29,6 @@ alias company-store='cd ~/workspace/pg/company_stores/'
 
 alias lg='lazygit'
 alias ..nvim="../ && nvim"
+
+# [Claude Code]
+alias claude-clean='rm -f ~/.claude.json.backup*'
