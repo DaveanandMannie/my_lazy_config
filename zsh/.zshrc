@@ -115,3 +115,13 @@ export PATH="$GOBIN:/usr/local/go/bin:$PATH"
 export NVM_DIR="$HOME/workspace/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 export PATH="$HOME/.local/bin:$PATH"
+
+# fnm
+FNM_PATH="/home/daveanand/.local/share/fnm"
+if [ -d "$FNM_PATH" ]; then
+  export PATH="$FNM_PATH:$PATH"
+  eval "$(fnm env --shell zsh)"
+fi
+
+#1pass
+export SSH_AUTH_SOCK=~/.1password/agent.sock
