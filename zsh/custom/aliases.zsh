@@ -40,7 +40,11 @@ alias portal-dev='cd ~/workspace/pg/portal/'
 alias company-store='cd ~/workspace/pg/company_stores/'
 alias company-stores='cd ~/workspace/pg/company_stores/'
 
-
+# [wikijs] =======================================================================
+alias docs='cd ~/workspace/pg/mkdocs/'
 # [Claude Code] =======================================================================
 alias claude-clean='rm -f ~/.claude.json.backup*'
 
+
+# [wsl]
+alias pwsh="/mnt/c/Users/DaveanandMannie/scoop/apps/pwsh/current/pwsh.exe"

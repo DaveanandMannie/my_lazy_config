@@ -19,7 +19,7 @@ end
 -- colourscheme
 -------------------------------------------------------
 vim.cmd("colorscheme wildcharm")
-vim.api.nvim_set_hl(0, "Normal", { bg = "#18131e" })
+-- vim.api.nvim_set_hl(0, "Normal", { bg = "#18131e" })
 -- for  boarders
 vim.api.nvim_set_hl(0, "VertSplit", {
   fg = "#E858F5",
@@ -28,12 +28,12 @@ vim.api.nvim_set_hl(0, "VertSplit", {
   ctermfg = 15,
 })
 -- for  menus
-vim.api.nvim_set_hl(0, "Pmenu", {
-  fg = "NONE",
-  bg = "#1A1A1A",
-  ctermbg = 0,
-  ctermfg = 15,
-})
+-- vim.api.nvim_set_hl(0, "Pmenu", {
+--   fg = "NONE",
+--   bg = "#1A1A1A",
+--   ctermbg = 0,
+--   ctermfg = 15,
+-- })
 
 -- for git
 vim.api.nvim_set_hl(0, "SnacksPickerGitStatusUntracked", { default = false, link = "BlinkCmpMenuSelection" })
