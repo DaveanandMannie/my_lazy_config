@@ -130,3 +130,10 @@ fi
 #1pass
 # export SSH_AUTH_SOCK=~/.1password/agent.sock
 [[ -S ~/.1password/agent.sock ]] && export SSH_AUTH_SOCK=~/.1password/agent.sock
+
+# bun completions
+[ -s "/home/daveanand/.bun/_bun" ] && source "/home/daveanand/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
